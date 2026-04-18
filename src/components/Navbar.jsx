@@ -41,7 +41,11 @@ export default function Navbar() {
           </div>
 
           {/* Actions */}
-          <div className="flex items-center space-x-8">
+          <div className="flex items-center space-x-4 sm:space-x-8">
+            <button className="text-gray-950 dark:text-gray-300 hover:text-primary dark:hover:text-primary transition-colors flex sm:hidden flex-col items-center gap-1">
+              <Search className="w-7 h-7" />
+            </button>
+
             <button 
               onClick={toggleTheme}
               className="text-gray-950 dark:text-gray-300 hover:text-primary dark:hover:text-primary transition-colors flex flex-col items-center gap-1"
@@ -51,9 +55,9 @@ export default function Navbar() {
               <span className="text-xs font-semibold uppercase tracking-wider hidden sm:block">Theme</span>
             </button>
 
-            <button className="text-gray-950 dark:text-gray-300 hover:text-primary dark:hover:text-primary transition-colors hidden sm:flex flex-col items-center gap-1">
+            <button className="text-gray-950 dark:text-gray-300 hover:text-primary dark:hover:text-primary transition-colors flex flex-col items-center gap-1">
               <User className="w-7 h-7" />
-              <span className="text-xs font-semibold uppercase tracking-wider">Account</span>
+              <span className="text-xs font-semibold uppercase tracking-wider hidden sm:block">Account</span>
             </button>
             
             <Link to="/cart" className="relative text-gray-950 dark:text-gray-300 hover:text-primary dark:hover:text-primary transition-colors flex flex-col items-center gap-1">
